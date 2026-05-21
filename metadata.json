@@ -1,0 +1,6 @@
+{
+  "name": "DesignLift",
+  "description": "Extract design systems from any live website URL and export tokens in Figma-compatible formats.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
